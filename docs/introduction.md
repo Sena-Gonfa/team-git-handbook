@@ -13,3 +13,9 @@ Initialize a new Git repository to start tracking a project's history:
 ```bash
 git init
 ```
+
+To stage a commit:
+
+```bash
+git add.
+```
