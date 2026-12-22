@@ -20,3 +20,4 @@ git status
 ```bash
 git log --oneline
 ```
+Always include a LICENSE file in the root of your repository so users know their legal rights.
