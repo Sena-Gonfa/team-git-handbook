@@ -10,13 +10,13 @@ A collaborative Markdown handbook explaining **Software Engineering Professional
 
 **Team Members:** Sena Gonfa (Maintainer)
 
-| #   | Name       | Student ID | GitHub                                       | Role        | Assigned Page                                        |
-| --- | :--------- | :--------- | :------------------------------------------- | :---------- | :--------------------------------------------------- |
-| 1   | Sena Gonfa | ETS1530/18 | [@Sena-Gonfa](https://github.com/Sena-Gonfa) | Maintainer  | [`docs/introduction.md`](docs/introduction.md)       |
-| 2   | Full Name  | Student ID | @username                                    | Contributor | [`docs/basic-commands.md`](docs/basic-commands.md)   |
-| 3   | Full Name  | Student ID | @username                                    | Contributor | [`docs/branching.md`](docs/branching.md)             |
-| 4   | Full Name  | Student ID | @username                                    | Contributor | [`docs/remote-workflow.md`](docs/remote-workflow.md) |
-| 5   | Full Name  | Student ID | @username                                    | Contributor | [`docs/pull-requests.md`](docs/pull-requests.md)     |
+| #   | Name                     | Student ID | GitHub                                                 | Role        | Assigned Page                                        |
+| --- | :----------------------- | :--------- | :----------------------------------------------------- | :---------- | :--------------------------------------------------- |
+| 1   | Sena Gonfa               | ETS1530/18 | [@Sena-Gonfa](https://github.com/Sena-Gonfa)           | Maintainer  | [`docs/introduction.md`](docs/introduction.md)       |
+| 2   | Selome Alebachew         | ETS1526/18 | [@selomemain0-oss](https://github.com/selomemain0-oss) | Contributor | [`docs/basic-commands.md`](docs/basic-commands.md)   |
+| 3   | Sena Tesfaye             | ETS1531/18 | [@josmelabs](https://github.com/josmelabs)             | Contributor | [`docs/branching.md`](docs/branching.md)             |
+| 4   | Khalid Khadar            | ETS1874/18 | [@cigrama2-ai](https://github.com/cigrama2-ai)         | Contributor | [`docs/remote-workflow.md`](docs/remote-workflow.md) |
+| 5   | Makuach Samuel Mayom Gai | ETS1856/18 | [@Makuach13012] (https://github.com/Makuach13012)      | Contributor | [`docs/pull-requests.md`](docs/pull-requests.md)     |
 
 ## Handbook Contents
 
