@@ -59,3 +59,12 @@ Git branching is an essential part of collaborative software development. It all
 - **Safe Experimentation:** Developers can test new ideas without affecting the main branch.
 - **Better Organization:** Each feature or bug fix can have its own branch.
 - **Easy Collaboration:** Team members can work independently and combine their changes through pull requests.
+
+---
+
+## Contributor Information
+
+- **Name:** Sena
+- **Student ID:** [ETS1531/18]
+- **Role:** Contributor 3
+- **Topic:** Git Branching
