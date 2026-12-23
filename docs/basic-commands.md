@@ -10,6 +10,8 @@ Software contributes to economic growth by improving productivity, reducing oper
 
 However, automation can replace some traditional jobs, and developing and maintaining software can be expensive. Software failures and cyberattacks can also cause financial losses.
 
+For example, online banking allows customers to transfer money and check their accounts without visiting a bank. This saves time and makes financial servies more accessible.
+
 3. Societal Impact of Software
 
 Software has changed the way people communicate, learn, work, and interact with each other. Educational applications support online learning, while healthcare software helps medical professionals manage patient information and improve services. Social media also makes communication easier across different locations.
