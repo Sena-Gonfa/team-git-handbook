@@ -8,7 +8,7 @@ A collaborative Markdown handbook explaining **Software Engineering Professional
 
 ## Team Members
 
-**Team Members:** Sena Gonfa (Maintainer)
+**Team Members:** Sena Gonfa (Maintainer, @Sena-Gonfa, ETS1530/18)
 
 | #   | Name                     | Student ID | GitHub                                                 | Role        | Assigned Page                                        |
 | --- | :----------------------- | :--------- | :----------------------------------------------------- | :---------- | :--------------------------------------------------- |
