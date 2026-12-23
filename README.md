@@ -8,7 +8,7 @@ A collaborative Markdown handbook explaining **Software Engineering Professional
 
 ## Team Members
 
-**Team Members:** Sena Gonfa (Maintainer), Selome Alebachew (Contributor)
+**Team Members:** Sena Gonfa (Maintainer), Selome Alebachew (Contributor), Makuach Samuel Mayom Gai (Contributor)
 
 | #   | Name                     | Student ID | GitHub                                                 | Role        | Assigned Page                                        |
 | --- | :----------------------- | :--------- | :----------------------------------------------------- | :---------- | :--------------------------------------------------- |
